@@ -1,0 +1,14 @@
+[2026-01-29T07:57:11.627435000Z INFO  solana_test_validator] agave-validator 3.0.12 (src:5a068902; feat:3604001754, client:Agave)
+[2026-01-29T07:57:11.628278000Z INFO  solana_test_validator] Starting validator with: ArgsOs {
+        inner: [
+            "solana-test-validator",
+            "--ledger",
+            ".anchor/test-ledger",
+            "--mint",
+            "3i5TezH639Q7P68wJs6FsRsrZ6dUi3FEUpAzR15SEDX4",
+            "--bpf-program",
+            "22222222222222222222222222222222222222222222",
+            "/Users/a1/Documents/test/web3/solana_task/vault_project/target/deploy/blueshift_anchor_vault.so",
+        ],
+    }
+[2026-01-29T07:57:11.628961000Z WARN  solana_perf] CUDA is disabled

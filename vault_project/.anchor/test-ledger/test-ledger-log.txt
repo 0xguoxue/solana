@@ -1,0 +1,1 @@
+Error: program file does not exist: /Users/a1/Documents/test/web3/solana_task/vault_project/target/deploy/blueshift_anchor_vault.so
